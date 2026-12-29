@@ -1,5 +1,5 @@
 # Python-ping-pong
-Easy code for playing pink pong on mobile or PC
+Easy code for playing pink pong on mobile or PC (specially for mobile )
 from kivy.app import App
 from kivy.uix.widget import Widget
 from kivy.graphics import Rectangle, Color, Ellipse, Line
